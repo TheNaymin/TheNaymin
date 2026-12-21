@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="katman_1" data-name="katman 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 333.92 314.3">
+  <defs>
+    <style>
+      .cls-1 {
+        filter: url(#drop-shadow-2);
+      }
+
+      .cls-2 {
+        filter: url(#drop-shadow-1);
+      }
+
+      .cls-3 {
+        fill: #4822fc;
+      }
+
+      .cls-4 {
+        fill: url(#Adsız_degrade_53);
+      }
+
+      .cls-5 {
+        fill: url(#Adsız_degrade_56);
+      }
+    </style>
+    <filter id="drop-shadow-1" x="254.24" y="0" width="79.68" height="80.64" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="2"/>
+      <feFlood flood-color="#000" flood-opacity=".3"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-2" x="-6.84" y="15.48" width="302" height="305" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur-2" stdDeviation="2"/>
+      <feFlood flood-color="#000" flood-opacity=".3"/>
+      <feComposite in2="blur-2" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="Adsız_degrade_56" data-name="Adsız degrade 56" x1="204.67" y1="197.39" x2="188.48" y2="334.23" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset=".32" stop-color="#020202"/>
+      <stop offset=".47" stop-color="#090909"/>
+      <stop offset=".58" stop-color="#161616"/>
+      <stop offset=".67" stop-color="#282828"/>
+      <stop offset=".76" stop-color="#3f3f3f"/>
+      <stop offset=".83" stop-color="#5c5c5c"/>
+      <stop offset=".9" stop-color="#7f7f7f"/>
+      <stop offset=".96" stop-color="#a6a6a6"/>
+      <stop offset="1" stop-color="#c6c6c6"/>
+    </linearGradient>
+    <linearGradient id="Adsız_degrade_53" data-name="Adsız degrade 53" x1="144.23" y1="90.09" x2="136.98" y2="366.47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset=".38" stop-color="#010101"/>
+      <stop offset=".53" stop-color="#080808"/>
+      <stop offset=".63" stop-color="#141414"/>
+      <stop offset=".71" stop-color="#252525"/>
+      <stop offset=".78" stop-color="#3b3b3b"/>
+      <stop offset=".84" stop-color="#575757"/>
+      <stop offset=".9" stop-color="#777"/>
+      <stop offset=".95" stop-color="#9c9c9c"/>
+      <stop offset="1" stop-color="#c6c6c6"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-2">
+    <path class="cls-3" d="M260.43,40.51c2.58-.23,16.26-1.73,25.72-13.6,6.64-8.34,7.62-17.28,7.81-20.74.17,2.87,1.17,13.93,10.23,23.3,9.33,9.64,20.78,10.83,23.57,11.04-2.88.2-13.89,1.29-23.16,10.37-9.62,9.42-10.72,20.91-10.91,23.7-.14-2.99-1-13.32-9.16-22.35-9.34-10.35-21.49-11.52-24.11-11.72Z"/>
+  </g>
+  <g class="cls-1">
+    <path class="cls-5" d="M242.2,214.58v.08c.12,1.75,4.2,70.79-62.1,95.66-16.03-3.84-31.35-11.82-42.86-23.31-1.19-1.19-2.34-2.42-3.45-3.68,1.72-.79,40.63-18.87,54.66-63.18l-45.44,45.49s11.39-54,50.08-86.67c38.69-32.67,73.37-33.95,78.49-33.83,0,0-30.21,17.2-29.37,69.44Z"/>
+    <path class="cls-4" d="M104.42,67.47C83.37.56-11.99,16.27,1.26,91.52c11.54,45.58,87.98,52.06,86.93,76.68-.13,2.99-1.02,6.99-2.15,10.99-2.08,7.36-4.9,14.5-8.31,21.35-34.71,69.68,22.88,130.07,102.36,109.77-17.7-4.26-34.39-13.42-46.29-26.99-.04.02-.06.03-.06.03-33.73-47.13,14.38-117.68,59.73-151.92,26.31-15.25,60.13-7.4,69.47-6.83,6.78.41,18.4-2.93,14.32-3.75-34.02-6.82,2.3-1.2,4.01-2.28,3.18-1.83,9.67-8.99,5.87-11.34-19.5-7.74-25.69-22.14-25.69-22.14-8.35-21.37-31.91-21.86-29.81-26.7,0,0,11.71-25.91,11.71-25.91-25.74,16.75-30.93,29-18.91-10.24-14.6,7.24-33.85,18.77-53.18,36.82-20.52,19.17-34.04,39.09-42.75,54.77-1.93,3.47-7.03,3.05-8.38-.68-2.4-6.65-4.81-13.31-7.21-19.96-3.07-8.49-5.8-17.1-8.51-25.71ZM228.29,84.2s20.08.26,24.77,9.99c0,0-13.23,2.31-24.77-9.99Z"/>
+  </g>
+</svg>

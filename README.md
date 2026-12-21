@@ -1,23 +1,40 @@
-<h2>Hello World 👋</h2>
+<p align="center">
+  <img src="assets/terminal.svg" width="860" alt="TheNaymin: computer engineer. Interests: anime, games, cars, Turkish history.">
+</p>
 
+<p align="center">
+  Computer engineer from Türkiye. I build for the web, and sometimes for the desktop.
+</p>
 
-I'm Numan
+<p align="center">
+  <code>Laravel</code> · <code>PHP</code> · <code>TypeScript</code> · <code>React</code> · <code>Go</code> · <code>Rust</code> · <code>Docker</code>
+</p>
 
- - <i>Currently,</i> Studying at computer engineering at Karabuk University.
- - And working on some front-end projects.
+<p align="center">
+  <b>Now:</b> <a href="https://github.com/TheNaymin/Adaland">Adaland</a> v1.0, a dynamic island for Windows 11 that idles at about 5 MB.
+</p>
 
- <h2>Here is My Contact 📮 </h2>
+<p align="center">
+  <b>Case study:</b> <a href="https://thenaymin.com/projeler/zencore">ZenCore and Ünal Oto</a>, a workshop management system live since October 2026 (<a href="https://github.com/TheNaymin/zencore-case">repo</a>).
+</p>
 
- - All my links in here > [My links](https://linktr.ee/thenaymin)
+<br>
 
- <h2>My Plans 🗒️</h2>
+<p align="center">
+  <a href="https://yuni.global">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/yuni-mark-white.svg">
+      <img src="assets/yuni-mark-black.svg" width="64" alt="Yuni">
+    </picture>
+  </a>
+</p>
 
-- > Research about *Web 3.0*
-- > Create my own webpage
-- > Focus on *freelance* jobs.
-- > Learning Python.
+<p align="center">
+  Co-founder of <a href="https://yuni.global"><b>Yuni</b></a>, a small studio building websites and management systems for local businesses.
+</p>
 
+<br>
 
-
-- # Thank you for visiting my github profile. For contact check my links.
-I'll share my project in here soon.
+<p align="center">
+  <a href="https://thenaymin.com">thenaymin.com</a>
+</p>
